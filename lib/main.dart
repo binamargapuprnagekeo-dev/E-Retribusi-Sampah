@@ -387,7 +387,7 @@ class _PembayaranFormState extends State<PembayaranForm> {
                         BorderRadius.vertical(top: Radius.circular(16))),
                 child: const Column(
                   children: [
-                    Text("Retribusi Persampahan",
+                    Text("SIBERES-PAY",
                         style: TextStyle(
                             color: Colors.white,
                             fontSize: 20,
